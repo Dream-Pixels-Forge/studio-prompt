@@ -1,0 +1,6 @@
+D:\AI\DREAM-PIXELS-FORGE\MVP\DEVS\studio-prompt\src-tauri\target\debug\deps\same_file-89ff703b01fc0923.d: C:\Users\Patrick\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\same-file-1.0.6\src\lib.rs C:\Users\Patrick\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\same-file-1.0.6\src\win.rs
+
+D:\AI\DREAM-PIXELS-FORGE\MVP\DEVS\studio-prompt\src-tauri\target\debug\deps\libsame_file-89ff703b01fc0923.rmeta: C:\Users\Patrick\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\same-file-1.0.6\src\lib.rs C:\Users\Patrick\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\same-file-1.0.6\src\win.rs
+
+C:\Users\Patrick\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\same-file-1.0.6\src\lib.rs:
+C:\Users\Patrick\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\same-file-1.0.6\src\win.rs:
